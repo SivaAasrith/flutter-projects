@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "508133417242",
+    "project_id": "shoply-a709b",
+    "storage_bucket": "shoply-a709b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:508133417242:android:b343dd8b18fbd9ff184ca3",
+        "android_client_info": {
+          "package_name": "com.example.shoply"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA_KJ2ZGGulYslOXs1qzI0HFd8OW0Cqa7Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

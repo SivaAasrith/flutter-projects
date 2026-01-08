@@ -1,0 +1,22 @@
+﻿Running Gradle task 'assembleDebug'...                              5.6s
+flutter : Gradle build 
+failed to produce an .apk 
+file. It's likely that this 
+file was generated under C:\f
+lutter_projects\shoply\build,
+ but the tool couldn't find 
+it.
+At line:1 char:1
++ flutter build apk --debug 
+2>&1 | Out-File -FilePath 
+"C:\flutter_proje ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~
+    + CategoryInfo           
+   : NotSpecified: (Gradle   
+  build fa...uldn't find i   
+ t.:String) [], RemoteExc    
+eption
+    + FullyQualifiedErrorId  
+   : NativeCommandError
+ 
